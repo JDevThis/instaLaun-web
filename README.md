@@ -17,3 +17,7 @@ A responsive Next.js website for the Dunstable shop. Run `npm.cmd run dev` on Wi
 The supplied company logo is used in the header and footer via Next.js Image. Replace `public/images/instalaundry-logo.png` to update the artwork. The original colours are bright blue #0178f0 and navy #131f50; smaller text and buttons use a darker accessible blue #0066cc. Palette tokens are in `app/globals.css`. Earlier screenshot assets remain unused reference material.
 
 The displayed address is 140 High St S, Dunstable LU6 3HR. Hours and contact details are owner-confirmed. No alternative address, fabricated ratings/reviews, example prices, collection/delivery offers or unsupported guarantees are displayed. Same-day options are enquiries subject to garment and drop-off time. There is no online booking, tracking or payment feature. Phone links launch the dialler and directions links open Google Maps without an API key. No deployment has been performed.
+
+## Motion
+
+Hero content uses a 420ms entrance with 70ms stagger. `app/scroll-motion.tsx` progressively enhances `data-reveal` elements with one-time 380ms scroll entrances using IntersectionObserver and the Web Animations API. Content remains visible without JavaScript. Reduced-motion preferences disable entrances and lifts, including when changed during a visit; keyboard focus immediately reveals animated content. Hover lifts only apply to fine pointers. Styling and timing are in `app/globals.css`.
