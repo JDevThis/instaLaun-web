@@ -14,3 +14,5 @@
 @media(min-width:901px) and (max-width:1100px){.nav{gap:20px}.nav .brand-logo{width:270px}.desktop-nav{gap:17px;font-size:12px}}
 @media(max-width:900px){.nav .brand-logo{width:280px}.nav .brand{max-width:calc(100% - 60px)}.header-call{display:none}.mobile-menu{margin-left:auto}.nav{gap:12px}}
 @media(max-width:400px){.nav .brand-logo{width:260px}}
+
+.footer-attribution{display:flex;flex-direction:column;gap:8px}.developer-credit{font-size:12px;line-height:1.7}.developer-credit a{color:#fff;text-decoration:underline;text-underline-offset:3px;font-weight:600}
