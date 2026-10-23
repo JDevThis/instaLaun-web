@@ -1,23 +1,27 @@
 # Instalaundry Dry Cleaners
 
-A responsive Next.js website for the Dunstable shop. Run `npm.cmd run dev` on Windows (or `npm run dev` elsewhere). Production: `npm.cmd run build`, then `npm.cmd run start`.
+Next.js recreation of the owner's Base44 design, with local image and font assets, seven service pages, responsive navigation and reduced-motion-aware entrances.
 
-## Where to edit
+## Run
 
-- `app/business.ts`: business name, telephone number and dial link, main address, opening hours, navigation, and hero image path/alt text/caption. Directions and metadata derive from these details.
-- `app/page.tsx`: service descriptions, shop journey, About copy, accessibility and payment statements, and page structure.
-- `app/globals.css`: colours, spacing, typography and responsive layout.
-- `app/mobile-menu.tsx`: mobile navigation behaviour, including Escape, outside click and focus-leave dismissal.
-- `app/layout.tsx`: page title and search description templates.
+`npm.cmd install`, then `npm.cmd run dev` on Windows. Use `npm` on other systems. Production: `npm.cmd run build` and `npm.cmd run start`.
 
-## Photos and content
+## Editing
 
-`public/images/garment-care.webp` is temporary AI-generated illustrative imagery, explicitly labelled on the page. It is not the shop, staff or customer work. Replace the source, alt text and caption together in `app/business.ts` when an approved genuine photo is available. The full-resolution original is `public/images/garment-care.png`. Generation provenance and prompt are in `docs/imagery.md`.
+- `app/business.ts`: confirmed address, phone, hours and navigation. Directions and metadata derive from these details.
+- `app/page.tsx`: homepage content and sections.
+- `app/services.ts`: service names, descriptions, images and slugs.
+- `app/services/[slug]/page.tsx`: shared service-page template.
+- `app/site-header.tsx`: transparent-to-white header and mobile menu.
+- `app/site-footer.tsx`: logo, contact links and visible linked developer credit.
+- `app/enquiry-form.tsx`: form design. Email delivery is NOT configured. Fields and submission are disabled and the page directs visitors to call. No personal data is accepted or stored. Supply a receiving address and configure an email provider before enabling it; no success message or delivery claim is simulated.
+- `app/globals.css` and `app/fonts.css`: responsive styles and locally hosted font declarations.
+- `app/scroll-motion.tsx`: one-time scroll entrances. Reduced motion and keyboard focus are respected.
 
-The supplied company logo is used in the header and footer via Next.js Image. Replace `public/images/instalaundry-logo.png` to update the artwork. The original colours are bright blue #0178f0 and navy #131f50; smaller text and buttons use a darker accessible blue #0066cc. Palette tokens are in `app/globals.css`. Earlier screenshot assets remain unused reference material.
+## Design assets
 
-The displayed address is 140 High St S, Dunstable LU6 3HR. Hours and contact details are owner-confirmed. No alternative address, fabricated ratings/reviews, example prices, collection/delivery offers or unsupported guarantees are displayed. Same-day options are enquiries subject to garment and drop-off time. There is no online booking, tracking or payment feature. Phone links launch the dialler and directions links open Google Maps without an API key. No deployment has been performed.
+`public/images/base44` contains optimised copies of the owner's public Base44 preview imagery, plus its footer logo. The images are illustrative, not actual shop/staff/customer photographs; this is disclosed in the footer. Original source mappings are in `docs/base44-assets.json`. `public/fonts` contains the Google Fonts Poppins and Open Sans files used by the reference. Older image assets are retained but are not used by this design.
 
-## Motion
+The reference's service list is preserved. Unverified blanket process claims such as everything being hand-finished or checked twice were replaced with enquiry-led language. No reviews, invented prices, delivery promises or online booking are added. The shop-convenience strip loops continuously, pauses on hover, and remains manually scrollable when reduced motion is preferred.
 
-Hero content uses a 420ms entrance with 70ms stagger. `app/scroll-motion.tsx` progressively enhances `data-reveal` elements with one-time 380ms scroll entrances using IntersectionObserver and the Web Animations API. Content remains visible without JavaScript. Reduced-motion preferences disable entrances and lifts, including when changed during a visit; keyboard focus immediately reveals animated content. Hover lifts only apply to fine pointers. Styling and timing are in `app/globals.css`.
+Build output, preview screenshots, downloaded source bundles and local browser profiles are excluded from Git. The Base44 editor wrapper and its temporary access token are not part of the application.

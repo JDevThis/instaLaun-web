@@ -15,14 +15,8 @@ export const business = {
 export const fullAddress = `${business.address}, ${business.town} ${business.postcode}`;
 export const directionsHref = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(fullAddress)}`;
 export const navigation = [
-  { label: 'Services', href: '#services' },
-  { label: 'How it works', href: '#how-it-works' },
-  { label: 'About', href: '#about' },
-  { label: 'Find us', href: '#find-us' },
+  { label: 'Services', href: '/#services' },
+  { label: 'Our promise', href: '/#promise' },
+  { label: 'How it works', href: '/#how-it-works' },
+  { label: 'Visit us', href: '/#visit' },
 ];
-// Replace src, alt and caption together when an original business photo is available.
-export const heroImage = {
-  src: '/images/garment-care.webp',
-  alt: 'Illustrative arrangement of pressed cotton shirts and neatly folded fabrics in soft daylight',
-  caption: 'Temporary illustrative image, AI-generated. Not a photograph of our shop.',
-};
