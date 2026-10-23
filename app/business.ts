@@ -20,9 +20,3 @@ export const navigation = [
   { label: 'How it works', href: '/#how-it-works' },
   { label: 'Visit us', href: '/#visit' },
 ];
-
-export const heroImage = {
-  src: '/images/garment-care.webp',
-  alt: 'Illustrative arrangement of pressed cotton shirts and neatly folded fabrics in soft daylight',
-  caption: 'Temporary illustrative image, AI-generated. Not a photograph of our shop.',
-};

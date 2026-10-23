@@ -4,7 +4,7 @@ import { Phone, MapPin, Clock3, ArrowDown } from 'lucide-react';
 import { business, directionsHref, fullAddress } from './business';
 import { services } from './services';
 
-export default function SiteFooter({visitHref = '/#find-us'}: {visitHref?: string}) {
+export default function SiteFooter({visitHref = '/#visit'}: {visitHref?: string}) {
   return <>
     <footer>
       <div className="container footer-main">
