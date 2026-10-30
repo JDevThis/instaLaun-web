@@ -16,7 +16,7 @@ const promises = [
   { title: 'Your local garment care shop', body: 'A place to ask questions, drop off your items and collect them when ready, right here on High Street South.' },
 ];
 const steps = [
-  { title: 'Drop in', body: 'Bring your items to 140 High St S during opening hours. No appointment, nothing to book.' },
+  { title: 'Drop in', body: 'Bring your items to 140 High Street South during opening hours. No appointment, nothing to book.' },
   { title: 'A proper look', body: 'Tell us about the fabric, trims, stains and anything fragile. Discuss your care instructions with us at the counter.' },
   { title: 'The right treatment', body: 'Discuss washing, drying, ironing or dry cleaning, along with the price and expected collection time.' },
   { title: 'Care for the finish', body: 'Let us know how you would like your garments returned and discuss any specific finishing requirements.' },
@@ -42,7 +42,7 @@ export default function Home() {
               <a className="button light" href={business.phoneHref}><Phone size={14}/>{business.phone}</a>
             </div>
           </div>
-          <div className="hero-facts"><span>Wash &middot; Dry &middot; Iron &middot; Dry clean</span><span>Mon&ndash;Fri 9&ndash;6 &middot; Sat 9&ndash;5</span><span>{fullAddress}</span></div>
+          <div className="hero-facts"><span>Dry clean &middot; Alterations &middot; Wash &middot; Dry &middot; Iron</span><span>Mon to Friday 9AM &ndash; 6PM &middot; Saturday 9AM &ndash; 5PM</span><span>{fullAddress}</span></div>
         </div>
       </section>
       <ServiceRibbon/>
@@ -50,7 +50,7 @@ export default function Home() {
         <div data-reveal className="about-copy">
           <p className="eyebrow">Dunstable &middot; LU6 3HR</p>
           <h2>A garment care house<br/><em>on your high street.</em></h2>
-          <p>Instalaundry Drycleaners is a professional dry cleaning and garment care shop at 140 High St S. We cover washing, drying, ironing and standard dry cleaning &mdash; for everyday clothing and for the delicate pieces you would rather not risk at home.</p>
+          <p>Instalaundry Drycleaners is a professional dry cleaning and garment care shop at 140 High Street South. We cover washing, drying, ironing and standard dry cleaning &mdash; for everyday clothing and for the delicate pieces you would rather not risk at home.</p>
           <p>From a basket of family laundry to a garment that needs a little extra care, start with a conversation. Bring your items in and we will discuss what we can do, the price and when they will be ready.</p>
           <div className="about-facts">
             <div><h3>Six days a week</h3><p>Monday to Saturday, straight through the day.</p></div>

@@ -3,7 +3,7 @@ export const business = {
   name: 'Instalaundry Dry Cleaners',
   phone: '01582 559999',
   phoneHref: 'tel:+441582559999',
-  address: '140 High St S',
+  address: '140 High Street South',
   town: 'Dunstable',
   postcode: 'LU6 3HR',
   hours: [
@@ -12,7 +12,7 @@ export const business = {
     { days: 'Sunday', time: 'Closed' },
   ],
 };
-export const fullAddress = `${business.address}, ${business.town} ${business.postcode}`;
+export const fullAddress = `${business.address}, ${business.town}, ${business.postcode}`;
 export const directionsHref = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(fullAddress)}`;
 export const navigation = [
   { label: 'Services', href: '/#services' },
