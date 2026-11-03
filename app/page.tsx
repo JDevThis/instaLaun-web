@@ -34,7 +34,7 @@ export default function Home() {
         <div className="hero-shade"/>
         <div className="container hero-inner">
           <div className="hero-copy">
-            <p className="eyebrow">Drycleaners &middot; High Street South, Dunstable</p>
+            {/* <p className="eyebrow">Drycleaners &middot; High Street South, Dunstable</p> */ }
             <h1>Perfection in<br/><em>every thread.</em></h1>
             <p className="hero-description">Professional dry cleaning and garment care in Dunstable &mdash; washing, drying, ironing and dry cleaning for everyday clothing and for the delicate pieces you would rather not risk.</p>
             <div className="actions">
