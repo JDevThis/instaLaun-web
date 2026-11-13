@@ -2,7 +2,21 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Phone, MapPin, Clock3, ArrowDown } from 'lucide-react';
 import { business, directionsHref, fullAddress } from './business';
-import { services } from './services';
+import WhatsAppLink from './whatsapp-link';
+
+const footerServices = [
+  ['Dry Cleaning', '/services/dry-cleaning'],
+  ['Shirts', '/services/shirts'],
+  ['Alterations', '/services/alterations'],
+  ['Designer Garments', '/services/designer-garments'],
+  ['Puffer Jackets', '/services/puffer-jackets'],
+  ['Bridal Service', '/services/bridal'],
+  ['Bed Linen Cleaning', '/services/duvets-bed-linen'],
+  ['Duvet Cleaning', '/services/duvets-bed-linen'],
+  ['Leather & Suede Cleaning', '/#visit'],
+  ['Curtain Cleaning', '/#visit'],
+  ['Same-day Service', '/#same-day'],
+];
 
 export default function SiteFooter({visitHref = '/#visit'}: {visitHref?: string}) {
   return <>
@@ -14,10 +28,11 @@ export default function SiteFooter({visitHref = '/#visit'}: {visitHref?: string}
           </Link>
           <p>A professional dry cleaning and garment care shop on Dunstable High Street South &mdash; washing, drying, ironing and dry cleaning for everyday clothing and delicate pieces.</p>
           <a className="button primary" href={business.phoneHref}><Phone size={14} strokeWidth={1.4}/>{business.phone}</a>
+          <WhatsAppLink className="button footer-whatsapp"/>
         </div>
         <div>
           <h3 className="eyebrow">Services</h3>
-          <ul className="footer-services">{services.map(service => <li key={service.id}><Link href={'/services/' + service.id}>{service.title}</Link></li>)}</ul>
+          <ul className="footer-services">{footerServices.map(([title, href]) => <li key={title}><Link href={href}>{title}</Link></li>)}</ul>
         </div>
         <div>
           <h3 className="eyebrow">Visit &amp; hours</h3>
@@ -31,6 +46,6 @@ export default function SiteFooter({visitHref = '/#visit'}: {visitHref?: string}
         <p>Dry cleaning &middot; Laundry &middot; Ironing &middot; Delicate care in Dunstable</p>
       </div>
     </footer>
-    <div className="mobile-actions"><a href={business.phoneHref}><Phone size={14}/>Call us</a><Link href={visitHref}><ArrowDown size={14}/>Visit us</Link></div>
+    <div className="mobile-actions"><a href={business.phoneHref}><Phone size={14}/>Call us</a><WhatsAppLink/><Link href={visitHref}><ArrowDown size={14}/>Visit us</Link></div>
   </>;
 }

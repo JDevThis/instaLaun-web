@@ -26,8 +26,8 @@ export const services = [
   {
     "id": "puffer-jackets",
     "title": "Puffer Jackets",
-    "image": "/images/base44/puffer-jackets.webp",
-    "alt": "Navy quilted puffer jacket draped over a pale oak chair in a bright studio",
+    "image": "/images/base44/navy-hooded-puffer.webp",
+    "alt": "Navy blue hooded puffer jacket with quilted padding",
     "blurb": "Down and synthetic puffers washed and dried properly, so the loft and shape come back to you.",
     "description": "Professional dry cleaning for all puffer jackets. We clean gently so your jacket stays full, fluffy and warm — no clumping, no damage. Fresh and ready to go!"
   },
@@ -42,8 +42,8 @@ export const services = [
   {
     "id": "shirts",
     "title": "Shirts",
-    "image": "/images/base44/shirts.webp",
-    "alt": "Crisp white cotton shirt on a slim wooden hanger against a soft white wall",
+    "image": "/images/base44/shirts-on-wooden-hangers.webp",
+    "alt": "White and pale blue shirts arranged on wooden hangers along a clothes rail",
     "blurb": "Shirts and business wear returned sharp \u2014 collars set, cuffs crisp, hung or folded your way.",
     "description": "Professional dry cleaning for all your shirts. Gentle care, perfect finish, always crisp and fresh. Look your best with us!"
   },

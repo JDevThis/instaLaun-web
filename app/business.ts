@@ -3,6 +3,8 @@ export const business = {
   name: 'Instalaundry Dry Cleaners',
   phone: '01582 559999',
   phoneHref: 'tel:+441582559999',
+  whatsapp: '+44 7877 060836',
+  whatsappHref: 'https://wa.me/447877060836',
   address: '140 High Street South',
   town: 'Dunstable',
   postcode: 'LU6 3HR',

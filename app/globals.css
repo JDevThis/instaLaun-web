@@ -39,3 +39,33 @@
 .footer-schedule{margin:0}.footer-schedule>div{margin-bottom:8px}
 .footer-schedule dt{font-size:13px;color:#a5bfd2}.footer-schedule dd{margin:0;font-size:15px;color:#e0e9f1;font-weight:400}
 .footer-bottom>p{color:inherit;font-size:12.5px;letter-spacing:.02em;line-height:1.7}
+
+/* Larger type and clearer contact options across desktop and mobile. */
+body{font-size:18px;font-weight:400}
+h2{font-size:54px}h3,.steps h3{font-size:25px}
+.eyebrow,.text-link,.form-grid label{font-size:13px;letter-spacing:.18em}
+.button{font-size:14px;letter-spacing:.1em;padding:14px 24px;max-width:100%;text-align:center}
+.small,.enquiry-panel .form-note,.footer-bottom>p,.footer-schedule dt{font-size:15px}
+.desktop-nav{font-size:13px;gap:24px;letter-spacing:.1em}
+.brand{background:white;padding:10px 12px;flex-shrink:1;min-width:0}
+.header-logo{display:block;width:270px;max-width:100%;height:auto}
+.hero-description{font-size:20px;max-width:670px;color:#f2f5f8}
+.hero-facts{font-size:14px;letter-spacing:.12em}
+.same-day-notice{color:white;font-size:20px;font-weight:600;margin-top:32px;scroll-margin-top:110px}
+.about-copy>p:not(.eyebrow),.promise-intro>p:not(.eyebrow),.service-card p,.steps p,.enquiry-panel>p,.footer-intro>p{font-size:18px}
+.about-facts p,.footer-services,.footer-detail address,.footer-schedule dd,.footer-main>div:not(:first-child)>a,.contact-details dl>div{font-size:17px}
+.about-facts h3,.photo-caption h3{font-size:21px}
+.form-grid input,.form-grid select,.form-grid textarea{font-size:17px;font-weight:400}
+.section-heading h2{font-size:50px}.promise-intro h2{font-size:56px}
+.footer-whatsapp{margin-top:16px;margin-left:12px;color:white}
+.footer-intro>p,.footer-bottom,.footer-main .eyebrow{color:#d2dfeb}
+.marquee-group li,.benefit-item{font-size:14px;letter-spacing:.18em}
+.service-detail .detail-lead{font-size:22px}
+@media(max-width:1200px){.desktop-nav{gap:16px}.header-logo{width:230px}.nav{gap:16px}}
+@media(max-width:1000px){.mobile-navigation>a:not(.button){font-size:14px}.mobile-actions{grid-template-columns:repeat(3,1fr)}.mobile-actions a{font-size:13px;letter-spacing:0;gap:7px;text-transform:none}.hero-description{font-size:20px}}
+@media(max-width:640px){.header-logo{width:210px}.brand{padding:8px}.menu-toggle{flex-shrink:0}h2,.process-section h2{font-size:39px}.section-heading h2{font-size:36px}.promise-intro h2{font-size:41px}.hero h1{font-size:48px}.hero-description{font-size:19px}.hero .eyebrow{font-size:13px}.promise-grid h3,.steps h3{font-size:25px}.contact-details dl>div{flex-wrap:wrap;font-size:16px}.contact-details address{font-size:22px}.footer-whatsapp{margin-left:0;display:flex;width:fit-content}.hero .button{padding-inline:20px}.service-detail h1{font-size:43px;overflow-wrap:anywhere}.enquiry-panel h3{font-size:30px}}
+@media(max-width:360px){.header-logo{width:190px}.hero h1{font-size:44px}.mobile-actions a{font-size:12px;gap:5px}}
+
+/* Keep the full hooded jacket visible in both service image layouts. */
+.service-photo img[src*="navy-hooded-puffer"],
+.service-detail-photo img[src*="navy-hooded-puffer"]{object-fit:contain;background:var(--pale)}
