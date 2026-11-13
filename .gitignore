@@ -13,3 +13,4 @@ Thumbs.db
 # Unused reference screenshots and full-size generation source
 public/images/Screenshot*.png
 public/images/garment-care.png
+.next-dev/
