@@ -69,3 +69,7 @@ h2{font-size:54px}h3,.steps h3{font-size:25px}
 /* Keep the full hooded jacket visible in both service image layouts. */
 .service-photo img[src*="navy-hooded-puffer"],
 .service-detail-photo img[src*="navy-hooded-puffer"]{object-fit:contain;background:var(--pale)}
+
+.alterations-content ul{margin:24px 0 0;padding-left:24px;color:var(--muted)}
+.alterations-content li{padding-left:6px;margin-block:12px}
+.alterations-content strong{font-weight:600;color:var(--navy)}

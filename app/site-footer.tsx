@@ -6,6 +6,7 @@ import WhatsAppLink from './whatsapp-link';
 
 const footerServices = [
   ['Dry Cleaning', '/services/dry-cleaning'],
+  ['Wash & Dry', '/#visit'],
   ['Shirts', '/services/shirts'],
   ['Alterations', '/services/alterations'],
   ['Designer Garments', '/services/designer-garments'],
@@ -24,7 +25,7 @@ export default function SiteFooter({visitHref = '/#visit'}: {visitHref?: string}
       <div className="container footer-main">
         <div className="footer-intro">
           <Link href="/" className="footer-logo">
-            <Image src="/images/base44/logo.jpg" alt="InstaLaundry - instant quality at affordable prices" width={650} height={80} sizes="(max-width: 700px) 85vw, 45vw"/>
+            <Image src="/images/instalaundry-drycleaners-logo.svg" alt="InstaLaundry Drycleaners - instant quality at affordable prices" width={2184} height={262} sizes="(max-width: 700px) 85vw, 45vw"/>
           </Link>
           <p>A professional dry cleaning and garment care shop on Dunstable High Street South &mdash; washing, drying, ironing and dry cleaning for everyday clothing and delicate pieces.</p>
           <a className="button primary" href={business.phoneHref}><Phone size={14} strokeWidth={1.4}/>{business.phone}</a>
