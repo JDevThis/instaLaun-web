@@ -44,7 +44,7 @@ export default function SiteFooter({visitHref = '/#visit'}: {visitHref?: string}
           <iframe
             className="footer-map"
             title={`Google Map of InstaLaundry Drycleaners at ${fullAddress}`}
-            src={`https://maps.google.com/maps?q=${encodeURIComponent(fullAddress)}&output=embed`}
+            src="https://maps.google.com/maps?cid=12753606623247244605&output=embed"
             loading="lazy"
             allowFullScreen
           />
