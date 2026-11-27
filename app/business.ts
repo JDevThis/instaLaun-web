@@ -5,6 +5,7 @@ export const business = {
   phoneHref: 'tel:+441582559999',
   whatsapp: '+44 7877 060836',
   whatsappHref: 'https://wa.me/447877060836',
+  instagramHref: 'https://www.instagram.com/instalaundrydrycleaners/',
   address: '140 High Street South',
   town: 'Dunstable',
   postcode: 'LU6 3HR',

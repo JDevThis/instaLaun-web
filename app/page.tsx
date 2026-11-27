@@ -2,7 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, ArrowUpRight, Phone, MapPin, Clock3 } from 'lucide-react';
 import SiteHeader from './site-header';
-import WhatsAppLink from './whatsapp-link';
+import SocialLinks from './social-links';
 import SiteFooter from './site-footer';
 import ServiceRibbon from './service-ribbon';
 import ScrollMotion from './scroll-motion';
@@ -41,7 +41,7 @@ export default function Home() {
             <div className="actions">
               <a className="button primary" href="#visit">Tell us what needs care</a>
               <a className="button light" href={business.phoneHref}><Phone size={14}/>{business.phone}</a>
-              <WhatsAppLink className="button light"/>
+              <SocialLinks className="button light"/>
             </div>
           </div>
           <p className="same-day-notice" id="same-day">Same-day service without extra charges</p>
@@ -98,8 +98,8 @@ export default function Home() {
           <div className="visit-grid">
             <div data-reveal className="contact-details">
               <div><MapPin/><div><p className="eyebrow">The shop</p><address>{business.address}<br/>{business.town}, {business.postcode}</address><a className="text-link" href={directionsHref}>Get directions <ArrowUpRight size={14}/></a></div></div>
-              <div><Phone/><div><p className="eyebrow">Ring the shop</p><a className="phone-link" href={business.phoneHref}>{business.phone}</a><p className="small">+44 1582 559999</p></div></div>
-              <div><div><p className="eyebrow">WhatsApp the shop</p><WhatsAppLink className="button"/><p className="small">{business.whatsapp}</p></div></div>
+              <div><Phone/><div><p className="eyebrow">Ring the shop</p><a className="phone-link" href={business.phoneHref}>{business.phone}</a></div></div>
+              <div><div><p className="eyebrow">Find us on social media</p><div className="actions"><SocialLinks className="button"/></div></div></div>
               <div><Clock3/><div><p className="eyebrow">Opening hours</p><dl>{business.hours.map(hours => <div key={hours.days}><dt>{hours.days}</dt><dd>{hours.time}</dd></div>)}</dl><p className="small visit-convenience">Wheelchair-accessible entrance and on-site parking. Credit cards, debit cards and contactless payments accepted.</p></div></div>
             </div>
             <div data-reveal><EnquiryForm/></div>

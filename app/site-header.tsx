@@ -18,7 +18,7 @@ export default function SiteHeader({hero = false}: {hero?: boolean}) {
     return()=>{document.removeEventListener('keydown',key);document.removeEventListener('pointerdown',outside)};
   },[open]);
   return <header ref={root} className={'site-header '+(hero&&!scrolled&&!open?'header-transparent':'header-solid')} onBlur={e=>{if(!e.currentTarget.contains(e.relatedTarget))setOpen(false)}}>
-    <div className="container nav"><Link href="/" className="brand" aria-label="Instalaundry home"><Image className="header-logo" src="/images/instalaundry-drycleaners-logo.svg" alt="InstaLaundry Drycleaners - instant quality at affordable prices" width={2184} height={262} priority sizes="(max-width: 640px) 210px, 270px"/></Link>
+    <div className="container nav"><Link href="/" className="brand" aria-label="Instalaundry home"><Image className="header-logo" src="/images/instalaundry-drycleaners-logo.svg" alt="InstaLaundry Drycleaners - instant quality at affordable prices" width={1960} height={276} priority/></Link>
       <nav className="desktop-nav" aria-label="Main navigation">{navigation.map(x=><Link key={x.href} href={x.href}>{x.label}</Link>)}</nav>
       <a href={business.phoneHref} className="button header-call"><Phone size={14}/>{business.phone}</a>
       <button className="menu-toggle" ref={toggle} aria-label={open?'Close menu':'Open menu'} aria-expanded={open} aria-controls="mobile-navigation" onClick={()=>setOpen(!open)}>{open?<X size={18}/>:<Menu size={18}/>}</button>

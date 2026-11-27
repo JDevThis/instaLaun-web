@@ -1,8 +1,8 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { Phone, MapPin, Clock3, ArrowDown } from 'lucide-react';
-import { business, directionsHref, fullAddress } from './business';
-import WhatsAppLink from './whatsapp-link';
+import { business, fullAddress } from './business';
+import SocialLinks from './social-links';
 
 const footerServices = [
   ['Dry Cleaning', '/services/dry-cleaning'],
@@ -25,11 +25,13 @@ export default function SiteFooter({visitHref = '/#visit'}: {visitHref?: string}
       <div className="container footer-main">
         <div className="footer-intro">
           <Link href="/" className="footer-logo">
-            <Image src="/images/instalaundry-drycleaners-logo.svg" alt="InstaLaundry Drycleaners - instant quality at affordable prices" width={2184} height={262} sizes="(max-width: 700px) 85vw, 45vw"/>
+            <Image src="/images/instalaundry-drycleaners-logo.svg" alt="InstaLaundry Drycleaners - instant quality at affordable prices" width={1960} height={276}/>
           </Link>
           <p>A professional dry cleaning and garment care shop on Dunstable High Street South &mdash; washing, drying, ironing and dry cleaning for everyday clothing and delicate pieces.</p>
-          <a className="button primary" href={business.phoneHref}><Phone size={14} strokeWidth={1.4}/>{business.phone}</a>
-          <WhatsAppLink className="button footer-whatsapp"/>
+          <div className="actions">
+            <a className="button primary" href={business.phoneHref}><Phone size={14} strokeWidth={1.4}/>{business.phone}</a>
+            <SocialLinks className="button light"/>
+          </div>
         </div>
         <div>
           <h3 className="eyebrow">Services</h3>
@@ -39,7 +41,13 @@ export default function SiteFooter({visitHref = '/#visit'}: {visitHref?: string}
           <h3 className="eyebrow">Visit &amp; hours</h3>
           <div className="footer-detail"><MapPin size={14} strokeWidth={1.4}/><address>{business.address}<br/>{business.town}, {business.postcode}</address></div>
           <div className="footer-detail"><Clock3 size={14} strokeWidth={1.4}/><dl className="footer-schedule">{business.hours.map(hours => <div key={hours.days}><dt>{hours.days}</dt><dd>{hours.time}</dd></div>)}</dl></div>
-          <a href={directionsHref} target="_blank" rel="noopener noreferrer">Get directions</a>
+          <iframe
+            className="footer-map"
+            title={`Google Map of InstaLaundry Drycleaners at ${fullAddress}`}
+            src={`https://maps.google.com/maps?q=${encodeURIComponent(fullAddress)}&output=embed`}
+            loading="lazy"
+            allowFullScreen
+          />
         </div>
       </div>
       <div className="container footer-bottom">
@@ -47,6 +55,6 @@ export default function SiteFooter({visitHref = '/#visit'}: {visitHref?: string}
         <p>Dry cleaning &middot; Laundry &middot; Ironing &middot; Delicate care in Dunstable</p>
       </div>
     </footer>
-    <div className="mobile-actions"><a href={business.phoneHref}><Phone size={14}/>Call us</a><WhatsAppLink/><Link href={visitHref}><ArrowDown size={14}/>Visit us</Link></div>
+    <div className="mobile-actions"><a href={business.phoneHref}><Phone size={14}/>Call us</a><SocialLinks/><Link href={visitHref}><ArrowDown size={14}/>Visit us</Link></div>
   </>;
 }
