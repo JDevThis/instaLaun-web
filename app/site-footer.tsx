@@ -48,6 +48,10 @@ export default function SiteFooter({visitHref = '/#visit'}: {visitHref?: string}
             loading="lazy"
             allowFullScreen
           />
+          <div className="footer-review-links">
+            <a href="https://www.google.com/maps?cid=12753606623247244605" target="_blank" rel="noopener noreferrer">Read Google reviews</a>
+            <a href="https://search.google.com/local/writereview?placeid=ChIJJ7TtgQVPdkgRPZ24_6bp_bA" target="_blank" rel="noopener noreferrer">Leave a Google review</a>
+          </div>
         </div>
       </div>
       <div className="container footer-bottom">
